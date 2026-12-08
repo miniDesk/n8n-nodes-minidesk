@@ -35,7 +35,7 @@ export class MiniDesk implements INodeType {
 	description: INodeTypeDescription = {
 		displayName: 'miniDesk',
 		name: 'miniDesk',
-		icon: { light: 'file:../../icons/minidesk.svg', dark: 'file:../../icons/minidesk.dark.svg' },
+		icon: { light: 'file:../../icons/minidesk.svg', dark: 'file:../../icons/minidesk.svg' },
 		group: ['transform'],
 		version: 1,
 		subtitle: '={{$parameter["operation"] + ": " + $parameter["resource"]}}',

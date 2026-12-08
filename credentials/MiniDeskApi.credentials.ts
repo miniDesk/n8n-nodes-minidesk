@@ -13,7 +13,7 @@ export class MiniDeskApi implements ICredentialType {
 
 	displayName = 'miniDesk API';
 
-	icon: Icon = { light: 'file:../icons/minidesk.svg', dark: 'file:../icons/minidesk.dark.svg' };
+	icon: Icon = { light: 'file:../icons/minidesk.svg', dark: 'file:../icons/minidesk.svg' };
 
 	documentationUrl = 'https://docs.minidesk.ai/integrations/n8n';
 

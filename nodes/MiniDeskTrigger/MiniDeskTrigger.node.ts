@@ -20,7 +20,7 @@ export class MiniDeskTrigger implements INodeType {
 	description: INodeTypeDescription = {
 		displayName: 'miniDesk Trigger',
 		name: 'miniDeskTrigger',
-		icon: { light: 'file:../../icons/minidesk.svg', dark: 'file:../../icons/minidesk.dark.svg' },
+		icon: { light: 'file:../../icons/minidesk.svg', dark: 'file:../../icons/minidesk.svg' },
 		group: ['trigger'],
 		version: 1,
 		subtitle: '={{$parameter["events"].join(", ")}}',
